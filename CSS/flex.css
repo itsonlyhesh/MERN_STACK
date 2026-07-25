@@ -1,15 +1,36 @@
 .container{
     display: flex;
     background-color: grey;
+justify-content: space-between;
+    align-items: center;
 }
 .box{
     width:100px;
     height:100px;
-    background-color: beige;
-    color:black;
+    background-color: black;
+    color: bisque;
     display: flex;
     margin: 10px;
     justify-content: center;
     line-height: 100px;
+}
 
+#controls{
+    background-color: cyan;
+    top:0px;
+    left:0px;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Movable boxes container */
+#box{
+    position: relative;
+    left: 0px;
+    top: 0px;
+    background-color:cadetblue;
+}
+*{
+    background-color: bisque;
 }
